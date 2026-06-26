@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0e1428;
+  color: #f9edc9;
+}
+
+/* Glassmorphism card */
+.glass {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(242, 218, 147, 0.18);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.glass-light {
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(207, 149, 39, 0.25);
+  backdrop-filter: blur(12px);
+}
+
+.gold-text {
+  background: linear-gradient(135deg, #f2da93, #cf9527, #f2da93);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.section-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #cf9527, transparent);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0e1428;
+}
+::-webkit-scrollbar-thumb {
+  background: #cf9527;
+  border-radius: 4px;
+}
+
+/* Live badge pulse */
+.live-dot {
+  animation: pulseGlow 1.6s ease-in-out infinite;
+}
